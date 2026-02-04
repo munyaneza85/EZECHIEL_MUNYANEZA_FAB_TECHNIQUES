@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../files"
+		},
+		{
+			"path": "../images"
+		},
+		{
+			"path": "../stylesheets"
+		}
+	]
+}
